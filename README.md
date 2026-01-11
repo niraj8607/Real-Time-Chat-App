@@ -162,10 +162,11 @@ root/
 This project is open-source and free to use for learning and development purposes.
 
 ---
-
+##Live Demo
+** Live :** https://realtimechatapp-frontend-pnmu.onrender.com/
 ## 👨‍💻 Author
 
-**Samagra Jaiswal**
+**Niraj Kumar**
 Software Developer | MERN Stack Enthusiast
 
 
